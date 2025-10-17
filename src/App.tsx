@@ -19,7 +19,7 @@ function App() {
   const [selectedShop, setSelectedShop] = useState<FirebaseStore | null>(null);
   const [showAuthModal, setShowAuthModal] = useState(false);
 
-  const handleShopSelect = (storeId: string, storeData: FirebaseStore) => {
+  const handleShopSelect = (_storeId: string, storeData: FirebaseStore) => {
     setSelectedShop(storeData);
     setCurrentView('shop');
   };
@@ -35,7 +35,7 @@ function App() {
     setCurrentView('checkout');
   };
 
-  const handleOrderComplete = (orderId: string) => {
+  const handleOrderComplete = () => {
     setCurrentView('order-success');
   };
 
